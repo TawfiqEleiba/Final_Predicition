@@ -1,0 +1,21 @@
+2026-05-08 17:54:49,073 - __main__ - INFO - Loaded config: config.yaml
+2026-05-08 17:54:49,073 - __main__ - INFO - ============================================================
+2026-05-08 17:54:49,074 - __main__ - INFO - RUNNING SCRAPER
+2026-05-08 17:54:49,074 - __main__ - INFO - ============================================================
+2026-05-08 17:54:49,612 - __main__ - INFO - Starting direct scraping process via scraper.py...
+2026-05-08 20:12:29,979 - __main__ - INFO - Scraping completed: c:\Users\ahmed\Desktop\Final Prediction Model\data\scraped\carrefour_products-2026-05-08.csv
+2026-05-08 20:12:29,998 - __main__ - INFO - ============================================================
+2026-05-08 20:12:29,999 - __main__ - INFO - MONTHLY RETRAIN CHECK
+2026-05-08 20:12:29,999 - __main__ - INFO - ============================================================
+2026-05-08 20:12:30,000 - __main__ - INFO -   Current month : 2026-05
+2026-05-08 20:12:30,000 - __main__ - INFO -   Last retrained: 2026-05
+2026-05-08 20:12:30,001 - __main__ - INFO -   Same month — no monthly retrain needed.
+2026-05-08 20:12:30,002 - __main__ - INFO - ============================================================
+2026-05-08 20:12:30,002 - __main__ - INFO - RUNNING INFERENCE
+2026-05-08 20:12:30,005 - __main__ - INFO - ============================================================
+2026-05-08 20:14:36,417 - __main__ - INFO - Inference completed: 7329 predictions
+2026-05-08 20:14:36,417 - __main__ - INFO - Output saved to data/predictions/ with date versioning
+2026-05-08 20:14:36,418 - __main__ - INFO - 
+============================================================
+2026-05-08 20:14:36,418 - __main__ - INFO - PIPELINE COMPLETED SUCCESSFULLY
+2026-05-08 20:14:36,419 - __main__ - INFO - ============================================================

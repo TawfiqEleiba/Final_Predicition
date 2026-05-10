@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+pyyaml
+xgboost
+lightgbm
+catboost
+playwright
+streamlit
